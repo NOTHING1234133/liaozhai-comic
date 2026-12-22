@@ -1,0 +1,4 @@
+interface:
+  display_name: "聊斋漫剧制作"
+  short_description: "从原文或一句灵感开始，分步收集素材，自动编剧、拆镜，按授权生成并验收成片"
+  default_prompt: "用 $liaozhai-comic 带我做一条志怪漫剧，先看我给的素材，每次只问一个关键问题，其余步骤自动推进。"
